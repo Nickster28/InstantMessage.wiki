@@ -2,8 +2,4 @@ A chat application to test what real-time messaging would be like, complete with
 
 ![](https://github.com/Nickster28/InstantMessage/blob/master/Screenshot.png)
 
-To run this project, just download and enter 
-
-`npm start`
-
-to start the server. This project relies on [socket.io](http://socket.io) to communicate between the different chat clients.
+To run this project, just download and enter `npm start` to start the server. This project relies on [socket.io](http://socket.io) to communicate between the different chat clients.
